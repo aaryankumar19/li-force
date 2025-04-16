@@ -1,0 +1,48 @@
+bank_id,bank_name,city,latitude,longitude,operating_hours,contact_phone,contact_email
+b5278a22-e18d-4564-a517-618de0b0dbfc,Regional Blood Services Ludhiana,Ludhiana,30.88743398385307,75.85482220796216,Mon-Sat 8:00 AM - 6:00 PM,+91-966-5684176,contact_0@regionalbloodservicesludhiana.org.in
+7477ce39-5bf7-4352-8448-0294ff4780db,Ludhiana Community Blood Drive,Ludhiana,30.932734121770284,75.86181100536167,By Appointment,+91-691-7897244,contact_1@ludhianacommunityblooddrive.org.in
+80df63e9-ea50-4922-9189-0f7454b960d2,Regional Blood Services Ludhiana,Ludhiana,30.898089168251882,75.83123748632319,Weekdays 8:30 AM - 4:30 PM,+91-962-6557797,contact_2@regionalbloodservicesludhiana.org.in
+01c265f8-1ddb-450a-a40e-5160252d9e0b,CareWell Ludhiana Transfusion Services,Ludhiana,30.902535506980414,75.87240194565463,Mon-Fri 10:00 AM - 4:00 PM; Sat 10:00 AM - 1:00 PM,+91-870-3230471,contact_3@carewellludhianatransfusionservices.org.in
+fb6c7d1a-66e8-437b-bc58-ae70d7a2b3ba,LifeLine Blood Bank Ludhiana,Ludhiana,30.916549075323573,75.80549851422795,Weekdays 8:30 AM - 4:30 PM,+91-870-5720762,contact_4@lifelinebloodbankludhiana.org.in
+719c64f8-41ef-4895-9151-8832ad27ecf1,LifeLine Blood Bank Ludhiana,Ludhiana,30.93411049434646,75.88386529804356,24/7 Emergency Services,+91-642-8075069,contact_5@lifelinebloodbankludhiana.org.in
+4daed9cb-fb5d-4a13-ab97-8a2b192dbf61,LifeLine Blood Bank Ludhiana,Ludhiana,30.923114923121567,75.8919263417574,Weekdays 8:30 AM - 4:30 PM,+91-929-8768378,contact_6@lifelinebloodbankludhiana.org.in
+16e8112c-6de0-4e1a-a20b-81787144860c,Regional Blood Services Ludhiana,Ludhiana,30.88642604221714,75.83620495846817,Mon-Fri 10:00 AM - 4:00 PM; Sat 10:00 AM - 1:00 PM,+91-697-9172670,contact_7@regionalbloodservicesludhiana.org.in
+95cd2adb-d95c-401b-bf91-48d334803f73,LifeLine Blood Bank Amritsar,Amritsar,31.609159002946612,74.87440692350046,By Appointment,+91-636-7452223,contact_8@lifelinebloodbankamritsar.org.in
+54f953c6-77f4-4963-a2c2-0e755393cde4,Regional Blood Services Amritsar,Amritsar,31.674394219398128,74.86740040027446,Weekdays 8:30 AM - 4:30 PM,+91-790-8458429,contact_9@regionalbloodservicesamritsar.org.in
+bdc198e2-7410-43f8-8440-22fbc2bd22ce,District Hospital Blood Unit (Amritsar),Amritsar,31.645918385221254,74.88575054810306,Mon-Fri 9:00 AM - 5:00 PM,+91-921-6111294,contact_10@districthospitalbloodunitamritsar.org.in
+ad489cd8-cd7c-41a1-bf12-4660104c3db6,CareWell Amritsar Transfusion Services,Amritsar,31.58940747743517,74.87821797605109,24/7 Emergency Services,+91-747-5842507,contact_11@carewellamritsartransfusionservices.org.in
+4a029f13-6d4d-44c5-a22b-d0e058b21856,Regional Blood Services Amritsar,Amritsar,31.57845030642826,74.90301834728781,Daily 7:00 AM - 7:00 PM,+91-671-4995507,contact_12@regionalbloodservicesamritsar.org.in
+e7dc3b6d-489c-4d16-91c7-27adcc36000e,Amritsar Blood Center,Amritsar,31.61011950113315,74.8801018024261,Mon-Fri 10:00 AM - 4:00 PM; Sat 10:00 AM - 1:00 PM,+91-942-4113538,contact_13@amritsarbloodcenter.org.in
+7b2795ad-2bc8-4c31-9f40-7cbef49d401c,Hope Hospital Blood Bank,Jalandhar,31.335091554716772,75.59608051237988,By Appointment,+91-926-1002711,contact_14@hopehospitalbloodbank.org.in
+4ff59a65-1178-4d0c-852a-5bed4de7d200,Hope Hospital Blood Bank,Jalandhar,31.299557263970783,75.59610034728394,By Appointment,+91-830-9506944,contact_15@hopehospitalbloodbank.org.in
+e28f63c2-92ee-476c-b8c4-7324ba928f8b,District Hospital Blood Unit (Jalandhar),Jalandhar,31.40978217571914,75.56841450799735,Mon-Fri 10:00 AM - 4:00 PM; Sat 10:00 AM - 1:00 PM,+91-999-7200439,contact_16@districthospitalbloodunitjalandhar.org.in
+a814f251-b7ee-469d-9988-fc40e5170963,District Hospital Blood Unit (Jalandhar),Jalandhar,31.287698539405532,75.51530488350424,By Appointment,+91-750-1000902,contact_17@districthospitalbloodunitjalandhar.org.in
+b8120e96-837a-4780-8ce2-2f8ffb74ca2c,Regional Blood Services Jalandhar,Jalandhar,31.287304194700297,75.55593647473133,Daily 7:00 AM - 7:00 PM,+91-665-2964927,contact_18@regionalbloodservicesjalandhar.org.in
+4c800ea8-d934-4e99-b287-d23f14f40e72,Hope Hospital Blood Bank,Jalandhar,31.276291368411815,75.5452316482342,Mon-Sat 8:00 AM - 6:00 PM,+91-866-9061218,contact_19@hopehospitalbloodbank.org.in
+9ab1bcbd-e186-4c46-b146-7187b1acbca3,Mohali Red Cross Blood Bank,Mohali,30.738806946672206,76.73167907578579,By Appointment,+91-992-9813736,contact_20@mohaliredcrossbloodbank.org.in
+a7ccfcd9-4ffc-48de-9a54-6ae6811e7e75,Mohali Community Blood Drive,Mohali,30.711503371639107,76.70786897382777,By Appointment,+91-772-7308121,contact_21@mohalicommunityblooddrive.org.in
+e5029ef9-e146-4aa2-b045-b8a39c361860,Mohali Blood Center,Mohali,30.6627579946084,76.71275788258815,Weekdays 8:30 AM - 4:30 PM,+91-970-6418723,contact_22@mohalibloodcenter.org.in
+8ed3c568-0114-4ac7-b6ac-7ff2753e025f,Mohali Red Cross Blood Bank,Mohali,30.71524224747603,76.75095316395999,Daily 7:00 AM - 7:00 PM,+91-727-3663361,contact_23@mohaliredcrossbloodbank.org.in
+7346fd39-6178-4719-ac0f-28ad52ea7c5a,Mohali Red Cross Blood Bank,Mohali,30.68762811093594,76.6701553947844,Mon-Sat 8:00 AM - 6:00 PM,+91-878-4273548,contact_24@mohaliredcrossbloodbank.org.in
+2da0d0bf-3480-4915-9a67-f55589284a2a,Regional Blood Services Patiala,Patiala,30.327229047753598,76.37715862706524,24/7 Emergency Services,+91-699-9428448,contact_25@regionalbloodservicespatiala.org.in
+9753f5a3-643e-426c-aab2-d79471d309bc,Hope Hospital Blood Bank,Patiala,30.368348996789972,76.41662638781072,Mon-Fri 9:00 AM - 5:00 PM,+91-759-9182486,contact_26@hopehospitalbloodbank.org.in
+310a7aaf-94f9-4b8f-8bcc-d3323b019769,CareWell Patiala Transfusion Services,Patiala,30.293100209979745,76.38297366227825,By Appointment,+91-780-2614119,contact_27@carewellpatialatransfusionservices.org.in
+2d3ca47e-78f1-433e-808f-d1e435ec0532,LifeLine Blood Bank Patiala,Patiala,30.383815082154552,76.36269320644791,Mon-Sat 8:00 AM - 6:00 PM,+91-666-6647106,contact_28@lifelinebloodbankpatiala.org.in
+14f03542-a1f5-4762-be77-72cfd562ffb1,LifeLine Blood Bank Bathinda,Bathinda,30.21368842621811,74.94332122947459,Weekdays 8:30 AM - 4:30 PM,+91-973-4942567,contact_29@lifelinebloodbankbathinda.org.in
+2dd55456-35d0-44ce-b96f-c1604e0a7ccf,Bathinda Red Cross Blood Bank,Bathinda,30.184833422435194,74.94512131247363,By Appointment,+91-775-1304661,contact_30@bathindaredcrossbloodbank.org.in
+5e7c974e-72d3-4d74-8909-e4bcadaf5cc0,Bathinda Blood Center,Bathinda,30.237290901071887,75.01347387417188,Mon-Fri 10:00 AM - 4:00 PM; Sat 10:00 AM - 1:00 PM,+91-874-1499862,contact_31@bathindabloodcenter.org.in
+0bc8c880-5764-4790-839f-2748d1508716,LifeLine Blood Bank Bathinda,Bathinda,30.235536926969026,74.94305954363703,Mon-Fri 9:00 AM - 5:00 PM,+91-753-1107680,contact_32@lifelinebloodbankbathinda.org.in
+504227d8-bab5-4257-ac19-22c0b4d29e4c,Regional Blood Services Pathankot,Pathankot,32.26779013014484,75.66106763457911,By Appointment,+91-854-9371545,contact_33@regionalbloodservicespathankot.org.in
+f4f02519-abb2-4bf2-9ba8-b79c3aa660c2,Pathankot Community Blood Drive,Pathankot,32.20950226319724,75.63763428211243,24/7 Emergency Services,+91-744-7455969,contact_34@pathankotcommunityblooddrive.org.in
+5c239330-751b-4486-b309-046389f00e17,Hoshiarpur Blood Center,Hoshiarpur,31.47913079378172,75.90370590094099,Mon-Sat 8:00 AM - 6:00 PM,+91-666-9615646,contact_35@hoshiarpurbloodcenter.org.in
+c1d6541b-6d73-4090-9c8b-b17da53d08c1,District Hospital Blood Unit (Hoshiarpur),Hoshiarpur,31.496852750910417,75.86739367783073,Mon-Sat 8:00 AM - 6:00 PM,+91-751-7543950,contact_36@districthospitalbloodunithoshiarpur.org.in
+1ac0ef00-6531-4770-b781-fd3da6d1d323,Firozpur Community Blood Drive,Firozpur,30.902806044447708,74.61471811685341,By Appointment,+91-824-3727208,contact_37@firozpurcommunityblooddrive.org.in
+7663a56f-3bde-417f-b927-d3eb5ee722c2,CareWell Firozpur Transfusion Services,Firozpur,30.899518116128114,74.58889947410178,Weekdays 8:30 AM - 4:30 PM,+91-774-4987263,contact_38@carewellfirozpurtransfusionservices.org.in
+dc0dbba4-f833-4687-bc5f-7471dfe53f75,Hope Hospital Blood Bank,Gurdaspur,32.0525308767091,75.40007210812071,Mon-Fri 9:00 AM - 5:00 PM,+91-680-5144055,contact_39@hopehospitalbloodbank.org.in
+e2c3594c-faf5-4f97-9501-99743dec0d96,Sangrur Community Blood Drive,Sangrur,30.274414774402867,75.82691762221116,Mon-Sat 8:00 AM - 6:00 PM,+91-721-9701414,contact_40@sangrurcommunityblooddrive.org.in
+5ebe775d-3d84-413d-a399-13e21ffd3fad,CareWell Moga Transfusion Services,Moga,30.838136678861883,75.24235689344708,Mon-Fri 10:00 AM - 4:00 PM; Sat 10:00 AM - 1:00 PM,+91-979-1918124,contact_41@carewellmogatransfusionservices.org.in
+345eb966-6f89-49e0-b146-7677ac727a4d,Regional Blood Services Kapurthala,Kapurthala,31.33599152447363,75.40180975358632,Mon-Fri 9:00 AM - 5:00 PM,+91-842-3970328,contact_42@regionalbloodserviceskapurthala.org.in
+e9c50900-e15a-423f-a95a-af5fb9a7704b,District Hospital Blood Unit (Kapurthala),Kapurthala,31.378227446745765,75.43470202932615,Mon-Fri 9:00 AM - 5:00 PM,+91-949-7146399,contact_43@districthospitalbloodunitkapurthala.org.in
+aa57051e-0045-4bd2-b1b6-db16380b2cc1,Fazilka Community Blood Drive,Fazilka,30.4503966382674,74.0209795915563,By Appointment,+91-942-6093458,contact_44@fazilkacommunityblooddrive.org.in
+5da4c9eb-f049-4539-97a0-1856ba2ecbdd,Barnala Red Cross Blood Bank,Barnala,30.4028973332196,75.56814040128396,Daily 7:00 AM - 7:00 PM,+91-967-5799687,contact_45@barnalaredcrossbloodbank.org.in
+760c862f-c51e-40f0-8688-ce7740a7c969,Regional Blood Services Malerkotla,Malerkotla,30.5302375526569,75.92312652472694,By Appointment,+91-829-5790086,contact_46@regionalbloodservicesmalerkotla.org.in

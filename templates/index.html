@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Donor Matcher</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin=""/>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Inline styles from previous example for completeness -->
+    <style>
+        /* Add the enhanced CSS styles from the previous example here */
+        #map { height: 400px; width: 100%; margin-bottom: 20px; border: 1px solid #ccc; border-radius: 0.3rem; box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075); }
+        body { font-family: sans-serif; line-height: 1.6; margin: 20px; background-color: #f8f9fa;}
+        .container { max-width: 1140px; margin: 30px auto; background-color: #fff; padding: 2rem; border-radius: 0.3rem; box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.075); }
+        h1 { text-align: center; margin-bottom: 1.5rem; color: #007bff; }
+        .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; margin-bottom: 1.5rem; }
+        .form-group label { display: block; margin-bottom: 0.5rem; font-weight: 600; }
+        .form-group select, .form-group input { width: 100%; padding: 0.75rem; border: 1px solid #dee2e6; border-radius: 0.3rem; box-sizing: border-box; }
+        button[type="submit"] { width: 100%; padding: 0.8rem; background-color: #007bff; color: white; border: none; border-radius: 0.3rem; cursor: pointer; font-size: 1.1rem; transition: background-color 0.2s ease; }
+        button[type="submit"]:hover { background-color: #0056b3; }
+        .results-section { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #dee2e6; }
+        #status-message, #error-message { text-align: center; padding: 0.5rem; margin-bottom: 1rem;}
+        .error-text { color: #dc3545; font-weight: bold;}
+        .table-container { overflow-x: auto; }
+        #results-table { width: 100%; border-collapse: collapse; margin-top: 1rem; box-shadow: 0 0.125rem 0.25rem rgba(0,0,0,0.075); }
+        #results-table th, #results-table td { border-bottom: 1px solid #dee2e6; padding: 0.8rem; text-align: left; }
+        #results-table thead th { background-color: #f8f9fa; font-weight: 600; }
+        #results-table tbody tr:hover { background-color: #f1f1f1; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Find Blood Donors</h1>
+        <p>Select the blood bank and requirement to find nearby, eligible donors.</p>
+
+        <form id="match-form">
+            <div class="form-grid">
+                <!-- ****** MODIFIED Dropdown ****** -->
+                <div class="form-group">
+                    <label for="bank_select">Select Blood Bank:</label>
+                    <select id="bank_select" name="bank_select" required>
+                        <option value="" disabled selected>-- Loading Banks... --</option>
+                        <!-- Options will be populated by JavaScript -->
+                    </select>
+                </div>
+                <!-- ****** END MODIFICATION ****** -->
+
+                <div class="form-group">
+                    <label for="blood_type">Required Blood Type:</label>
+                    <select id="blood_type" name="blood_type" required>
+                        <option value="" disabled selected>-- Select Blood Type --</option>
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="B+">B+</option>
+                        <option value="B-">B-</option>
+                        <option value="AB+">AB+</option>
+                        <option value="AB-">AB-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                        <!-- <option value="ALL">ALL (Any Type)</option> Removed ALL as compatibility handles it -->
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="units">Required Units:</label>
+                    <input type="number" id="units" name="units" required value="1" min="1">
+                </div>
+            </div>
+            <button type="submit">Find Matches</button>
+        </form>
+
+        <div class="results-section">
+            <h2>Results</h2>
+            <p id="status-message">Select options and submit the form to see results.</p>
+            <p id="error-message" class="error-text"></p>
+            <div id="map"></div>
+            <h3>Matching Donors List:</h3>
+            <div class="table-container">
+                <table id="results-table" style="display:none;">
+                    <thead>
+                        <tr>
+                            <th>Donor ID</th>
+                            <th>Blood Type</th>
+                            <th>Distance (km)</th>
+                            <th>Latitude</th>
+                            <th>Longitude</th>
+                            <th>Cluster</th>
+                            <th>Contact</th> <!-- Added Contact -->
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Results will be inserted here -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
